@@ -1,14 +1,7 @@
-<h1 align="center">About Me</h1>
+# Hi, I'm Pei-Sheng! 👋
 
-<p align="center">
-  Hi, I’m Pei-Sheng Li 👋<br>
-  I’m a software engineer from Kaohsiung, Taiwan. At ASE Group, I worked on enterprise applications, procurement automation, and LLM-based data processing.
-</p>
+I'm a software engineer from Kaohsiung, Taiwan, with experience in full-stack development, enterprise applications, and applied AI.
 
-<p align="center">
-  I also built an <a href="https://github.com/Baconbuilder/cafe-pos-demo">offline-first POS</a> used by two cafés and a restaurant. Outside work, I play guitar and build tools like <a href="https://github.com/Baconbuilder/bass-transcriber">Bass Transcriber</a>.
-</p>
+Previously, I worked at ASE Group, developing internal applications, automating procurement workflows, and building LLM-based data processing systems.
 
-<p align="center">
-  <a href="https://baconbuilder.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/pei-sheng-li-a71232196/">LinkedIn</a>
-</p>
+[**Portfolio**](https://baconbuilder.github.io/) · [**LinkedIn**](https://linkedin.com/in/pei-sheng-li-a71232196)
